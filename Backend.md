@@ -46,6 +46,6 @@ The code linked the funtionallity to the html file and returns them regarding th
 
 Urls
 -------
-The urls.py file conatians the structure and routing for the functionallity and can be found here:
+The urls.py file conatians the structure and routing for the application and can be found here:
 
      django/login/account/userlogin/urls.py
