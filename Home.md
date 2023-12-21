@@ -17,7 +17,7 @@ Installation
 ------------
 
 Make sure you have python installed.
-Install $project by running:
+Install django by running:
 
 
     ...\> py -m pip install Django
