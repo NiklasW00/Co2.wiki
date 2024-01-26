@@ -1,0 +1,17 @@
+##
+CO2 footprint web application
+The web application CO2 footprint is a project of DigiTec.Pilot in WS 23/24. The web developers are students from Clausthal University of Technology and Ostfalia University of Applied Sciences. This web application has been developed through the Django platform and allows users to calculate their daily CO2 emissions by entering information about their daily lives. The results can be shown via tables or diagrams. 
+##
+User requirements
+* An application that allows easy calculation personal CO2 emissions and show the results.
+* Users need the ability to access the application on mobile devices or PCs.
+* Personalized settings and updating of user account to cater to their specific workflows and needs.
+* An intuitive and user-friendly interface which makes inputting, updating and viewing easily.
+
+##
+Feature overview
+* Registration of web app with username, password and email.
+* Account can be updated and deleted.
+* After login, user can input information of daily activates in user interface.
+* After calculation, the CO2 emissions can be shown.
+* Compare personal usage average of CO2 emission is possible
