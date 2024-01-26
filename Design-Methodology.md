@@ -25,4 +25,8 @@ The web application CO2 footprint is a project of DigiTec.Pilot in WS 23/24. The
 ---------------------------------
 In this project, Django framework has been used to develop the backend. Django is a highly feature-rich framework used for building large and complex web applications. It includes features like user authentication, admin interface, form handling, internationalization support, and more. Django is suitable for rapid development and offers robust security.The frontend architecture development uses the html and JavaScript to design web pages, while the CSS language is used to support the formatting of web pages. 
 
+**CO2 emission calculation**
+---------------------------------
+Because of the convenience and lightness for the web app, CO2 emission calculation consists of three main components: household energy, transport selection and lifestyle (eating habits). Following methodologies show how to calculate CO2 emissions: 
+Energy consumption
 
