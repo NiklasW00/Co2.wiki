@@ -29,19 +29,19 @@ In this project, Django framework has been used to develop the backend. Django i
 ---------------------------------
 Because of the convenience and lightness for the web app, CO2 emission calculation consists of three main components: household energy, transport selection and lifestyle (eating habits). Following methodologies show how to calculate CO2 emissions: 
 * Energy consumption : CO2 = Econsumption [KWh] * 241 [g/KWh]
-* Public transport :
+* Public transport 
   * Train : CO2 = distance[km]×0.62×80[g/mile]
   * Tram : CO2 = distance[km]×0.62×72[g/mile]
   * Bus  : CO2 = distance[km]×0.62×46[g/mile]
   * Bike : CO2 = distance[km]×0.62×40[g/mile]
-  * Walk : CO2 emission is included in food
-* Private car :
-  * Electric | CO2 = distance[km]×0.62×180[g/mile]
-  * Gasoline | CO2 = distance[km]×0.62×290[g/mile]
-* Life style :
-  * Vegetarian | CO2 = 46 [kg/week]
-  * Vegan | CO2 = 36 [kg/week]
-  * With meat | CO2 = 61 [kg/week]
+  * Walk : CO2 = emission is included in food
+* Private car 
+  * Electric : CO2 = distance[km]×0.62×180[g/mile]
+  * Gasoline : CO2 = distance[km]×0.62×290[g/mile]
+* Life style 
+  * Vegetarian : CO2 = 46 [kg/week]
+  * Vegan : CO2 = 36 [kg/week]
+  * With meat : CO2 = 61 [kg/week]
 
 
 
